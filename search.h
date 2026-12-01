@@ -8,7 +8,6 @@
 #pragma once
 
 #include "mothership.h"
-#include "seafloor_survey.h"
 
 // #include "examples/robot_selector.h" // EXAMPLE
 
@@ -21,8 +20,6 @@ public:
 
 private:
   Mothership &mothership; // REQUIRED
-
-  SeafloorSurvey seafloorSurvey; // OPTIONAL
 
   // int robotsExplored = 0; // EXAMPLE
   // RobotSelector robotSelector; // EXAMPLE
